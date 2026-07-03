@@ -1,0 +1,40 @@
+/* Styles for Wakulima Smart Farm */
+body {
+	background-color: lightgreen;
+	margin: 0;
+	font-family: Arial, sans-serif;
+}
+
+h1 {
+	text-align: center;
+}
+
+nav {
+	background-color: darkgreen;
+	padding: 10px;
+}
+
+nav, nav a {
+	color: white;
+}
+
+img {
+	border: 2px solid black;
+	max-width: 100%;
+	height: auto;
+}
+
+.content, main {
+	width: 80%;
+	margin: 0 auto;
+	padding: 15px;
+	box-sizing: border-box;
+}
+
+footer {
+	background-color: darkgreen;
+	color: white;
+	padding: 15px 0;
+	text-align: center;
+}
+
